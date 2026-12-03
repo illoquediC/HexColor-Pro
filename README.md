@@ -12,9 +12,9 @@
   </p>
   
   <br>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg" height="50" alt="Kotlin" /> &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flutter/flutter-original.svg" height="50" alt="Flutter" /> &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://rustacean.net/assets/rustacean-flat-happy.svg" height="50" alt="Rust" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg" height="60" alt="Kotlin" /> &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flutter/flutter-original.svg" height="60" alt="Flutter" /> &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://rustacean.net/assets/rustacean-flat-happy.svg" height="60" alt="Rust" />
   <br><br>
   
   <a href="https://github.com/Jaypsmall/HexColor-Pro/releases/download/HexColorPro/HexColor_Pro_v1.0.2.apk">
